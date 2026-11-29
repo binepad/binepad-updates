@@ -1,1 +1,27 @@
-{"schemaVersion":1,"publishedAt":"2026-11-18T12:34:52.7898856+00:00","expiresAt":"2026-12-18T12:34:52.7898856+00:00","keyId":"binepad-firmware-2026","studio":[],"firmware":[],"devicePacks":[],"integrationPacks":[],"signature":"wb7k57zHY2bvR2eTl4xJ5WokSLEdiBoCcjYhCbeXeEBaJ\u002BhvFlrYfAM6hvZJtfO8cGT4n/xHeyQURnAC8lw7Ag=="}
+{
+  "schemaVersion": 1,
+  "publishedAt": "2026-11-29T14:51:43.7624381+00:00",
+  "expiresAt": "2026-12-29T14:51:43.7624381+00:00",
+  "keyId": "binepad-firmware-2026",
+  "studio": [],
+  "firmware": [
+    {
+      "id": "binepad.bnk8.application-bin",
+      "version": "6.0.136",
+      "channel": "stable",
+      "downloadUrl": "https://github.com/binepad/binepad-updates/releases/download/bnk8-v6.0.136/BNK8-6.0.136-USB-Update.bin",
+      "sha256": "D6A9997FF059060EC462E7387ACBDEC10115D5C955AB2D7301040637F523B253",
+      "signature": "P4dXeid1jNiCHZSpIj/4o9CDCJqoOFzXbwIHKttigiT6ABEzim9vSUjCFdFnLrS05LIdGA7vlieeRXcTBbxwDQ==",
+      "rolloutPercent": 100,
+      "minimumStudioVersion": "1.0.3",
+      "targetId": "binepad.bnk8",
+      "hardwareRevisions": [
+        "1"
+      ],
+      "protocolMajor": 1
+    }
+  ],
+  "devicePacks": [],
+  "integrationPacks": [],
+  "signature": "ck70vLSx5I1Q45J\u002BZYDd9VIYzoGLiXFPC\u002BKpXTrhNl30KnP7zbdfKhI043b\u002BBUMY7EWYi3\u002BSk66vltffq8aLQw=="
+}
