@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-29T14:51:43.7624381+00:00",
-  "expiresAt": "2026-12-29T14:51:43.7624381+00:00",
+  "publishedAt": "2026-12-27T19:50:16.0901796+00:00",
+  "expiresAt": "2027-01-26T19:50:16.0901796+00:00",
   "keyId": "binepad-firmware-2026",
   "studio": [],
   "firmware": [
@@ -23,5 +23,5 @@
   ],
   "devicePacks": [],
   "integrationPacks": [],
-  "signature": "ck70vLSx5I1Q45J\u002BZYDd9VIYzoGLiXFPC\u002BKpXTrhNl30KnP7zbdfKhI043b\u002BBUMY7EWYi3\u002BSk66vltffq8aLQw=="
+  "signature": "ZrVegthZCh0rTvM4sNUR8pKAN4fmwIgSjSjCSqpaJf8C2JW2Bobi\u002B6VPsXIi9A8RAspF0Lp1iSU9QnA0MZb4Wg=="
 }
