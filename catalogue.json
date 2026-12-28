@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-27T19:50:16.0901796+00:00",
-  "expiresAt": "2027-01-26T19:50:16.0901796+00:00",
+  "publishedAt": "2026-12-28T19:46:08.999947+00:00",
+  "expiresAt": "2027-01-27T19:46:08.999947+00:00",
   "keyId": "binepad-firmware-2026",
   "studio": [],
   "firmware": [
@@ -19,9 +19,24 @@
         "1"
       ],
       "protocolMajor": 1
+    },
+    {
+      "id": "binepad.bnk16.protected-uf2",
+      "version": "1.7.206",
+      "channel": "stable",
+      "downloadUrl": "https://github.com/binepad/binepad-updates/releases/download/bnk16-v1.7.206/BNK16-1.7.206-CLASSIC-V1-USB-UPDATE.uf2",
+      "sha256": "3F626D5DA8F859926C7C309B12F4209DA9A1A10D7AC3667CF626573ECD1AD803",
+      "signature": "BgJIzDhQypA7sJnBA\u002BOOfJpxTF6DJuNaVnTY8y3Qgvw5llLolUdo4isoPyYMvuarqvY\u002B381ZDrotbHGosUPfAg==",
+      "rolloutPercent": 100,
+      "minimumStudioVersion": "1.0.4",
+      "targetId": "binepad.bnk16",
+      "hardwareRevisions": [
+        "1"
+      ],
+      "protocolMajor": 1
     }
   ],
   "devicePacks": [],
   "integrationPacks": [],
-  "signature": "ZrVegthZCh0rTvM4sNUR8pKAN4fmwIgSjSjCSqpaJf8C2JW2Bobi\u002B6VPsXIi9A8RAspF0Lp1iSU9QnA0MZb4Wg=="
+  "signature": "WcJ8pp2G\u002B/OUvdjv0pgTuwWhz/K4GTmg7ADoXOezPh4DCeFR\u002BN8lWOd1iq9/a1kvtVOOQfCZAZnItBCgWMGL\u002BQ=="
 }
